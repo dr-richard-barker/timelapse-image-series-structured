@@ -1,0 +1,2 @@
+filename,species,treatment,videoUrl,notes
+keyframe_001.jpg,Arabidopsis thaliana,Gravatron demo,https://github.com/dr-richard-barker/timelapse-image-series/releases/download/v1.0/Gravatron_FlashLapse_DEMO-timelapse.mp4,Timelapse keyframe - full video in videoUrl (200 frames total)

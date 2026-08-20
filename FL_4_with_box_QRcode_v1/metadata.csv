@@ -1,0 +1,2 @@
+filename,species,treatment,videoUrl,notes
+keyframe_001.jpg,Arabidopsis thaliana,FL 4 with QR Code,https://github.com/dr-richard-barker/timelapse-image-series/releases/download/v1.0/FL_4_with_box_QRcode_v1-timelapse.mp4,Timelapse keyframe - full video in videoUrl (192 frames total)

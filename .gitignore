@@ -1,0 +1,6 @@
+*.mp4
+*.MOV
+*.AVI
+.DS_Store
+node_modules/
+dist/
